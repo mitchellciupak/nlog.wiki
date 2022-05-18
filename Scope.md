@@ -39,7 +39,7 @@
 
 ***
 
-## Page Update Log
+# Page Update Log
 * 20220518 - Created, per [Sprint 0: Discovery ](https://github.com/mitchellciupak/nlog/projects/1)
 * 20220518 - Added Personas, per [Issue #1: Define Personas](https://github.com/mitchellciupak/nlog/issues/1)
 * 20220518 - Added Use Cases, per [Issue #2: Define Use Cases](https://github.com/mitchellciupak/nlog/issues/2)
