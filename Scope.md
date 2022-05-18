@@ -4,6 +4,6 @@
 * Evaluator - Someone (can be the Self-Learner) who is looking to assess the time, effort, and value that the Self-Learner has put into learning categorially to assess the best path moving forward for the Self-Learner.
 
 
-## Updates Log
+## Page Update Log
 * 20220518 - Created, per [Sprint 0: Discovery ](https://github.com/mitchellciupak/nlog/projects/1)
 * 20220518 - Added personas, per [Issue #1: Personas](https://github.com/mitchellciupak/nlog/issues/1)
