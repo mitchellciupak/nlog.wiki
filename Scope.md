@@ -1,39 +1,38 @@
-# Scope
-## [Personas](https://github.com/mitchellciupak/nlog/issues/1)
+# [Personas](https://github.com/mitchellciupak/nlog/issues/1)
 * Self-Learner (self) - Someone who is learning many different tools and concepts, who is looking to organize the learning resources he/she uses to advance in a specific tool/software/language/etc. The Self-Learner is able to quickly identify resources that would be helpful to him/her, but does not have the time to organize them to be used later. Nor does the Self-Learner have the the time to prepare and organize their digital notebooks and note-taking software.
 * Evaluator - Someone (can be the Self-Learner) who is looking to assess the time, effort, and value that the Self-Learner has put into learning categorially to assess the best path moving forward for the Self-Learner.
 
-## [Use Cases](https://github.com/mitchellciupak/nlog/issues/2)
-### Use Case 1
+# [Use Cases](https://github.com/mitchellciupak/nlog/issues/2)
+## Use Case 1
 * Persona: Self-Learner
 * Scenario: The Self-Learner is organizing a new learning resource using nlog, the learning resources requires no annotation.
 * Use Case: The user runs the import command (undecided via cli, browser extension, or web app) and sees after a short period of time for the new resource to appear in Notion (Media (including web clip) & Training Log).
-### Use Case 2
+## Use Case 2
 *Persona: Self-Learner
 * Scenario: The Self-Learner is organizing a new learning resource using nlog, the learning resources will be annotated.
 * Use Case: The user runs the import command (undecided via cli, browser extension, or web app) and sees after a short period of time for the new resource to appear in Notion (Media (including web clip) & Training Log). The user also sees after a short period of time for the new resource to be now populated in their OneNote, ready for annotation.
-### Use Case 3
+## Use Case 3
 * Persona: Self-Learner
 * Scenario: The Self-Learner is starting to consume a new learning resource using nlog.
 * Use Case: The user runs the start command (undecided via cli, browser extension, or web app) and sees after a short period of time for the time tracking for the learning resource in Notion Training Logs has started.
-### Use Case 4
+## Use Case 4
 * Persona: Self-Learner
 * Scenario: The Self-Learner is organizing and starting to consume a new learning resource using nlog, the learning resources requires no annotation.
 * Use Case: Use Case 1 + Use Case 3
-### Use Case 5
+## Use Case 5
 * Persona: Self-Learner
 * Scenario: The Self-Learner is organizing and starting to consume a new learning resource using nlog, the learning resources will be annotated.
 * Use Case: Use Case 2 + Use Case 3
-### Use Case 6
+## Use Case 6
 (undecided: may be automatically performed after a week of open training)
 * Persona: Self-Learner
 * Scenario: The Self-Learner is done consuming a new learning resource using nlog
 * Use Case: The user runs the stop command (undecided via cli, browser extension, or web app) and sees after a short period of time for the time tracking for the learning resource in Notion Training Logs has stopped.
-### Use Case 7
+## Use Case 7
 * Persona: Evaluator
 * Scenario: The Evaluator is requesting a report between two time intervals
 * Use Case: The user runs the report command (undecided via cli, browser extension, or web app) and is given (undecided method (email, return, etc.) and format (pdf, html, md)) after a short period of time a report of time spent and resources used of all categories by category/alignment/path.
-### Use Case 8
+## Use Case 8
 * Persona: Evaluator
 * Scenario: The Evaluator is requesting a report between two time intervals, filtered by the category/alignment/path
 * Use Case: The user runs the report command (undecided via cli, browser extension, or web app) and is given (undecided method (email, return, etc.) and format (pdf, html, md)) after a short period of time a report of time spent and resources used of the specific category/alignment/path filtered.
