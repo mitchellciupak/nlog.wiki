@@ -32,6 +32,17 @@
 | FR 13 | nlog auth connect --onenote | Connect nlog to Microsoft Office Online account |
 | FR 14 | nlog auth status | Produce status report based on connections to nlog, Notion, or MS Office Online |
 
+# [Non-Functional Requirements](https://github.com/mitchellciupak/nlog/issues/4)
+| Non-Functional Requirement No. | Category | Description |
+|    :----:   |    :----:   |    :----:   |
+| NFR 1   | Security | The cli will authorize users using oauth and exchanged tokens |
+| NFR 2   | Security | Information will be encrypted in transit using HTTPS |
+| NFR 3   | Capacity | The application as a whole will be built to accommodate <10 users, per Issue #8 |
+| NFR 4   | Compatibility | The cli will have very low system requirements, no strict requirements will be listed |
+| NFR 5   | Compatibility | The cli will be primarily written for Linux based systems, but will be required to run on Windows Subsystem for Linux |
+| NFR 6   | Availability | The backend will be running on Firebase Functions, so the application's availability will be dictated by Google's standards |
+| NFR 6   | Scalability | The backend will be running on Firebase Functions, so the application's scalability will be dictated by Google's standards |
+| NFR 7   | Disaster Recovery |  There will be no DR plan for the backend, in the event of failure all data will be lost |
 
 ***
 
@@ -41,3 +52,4 @@
 * 20220518 - Added Use Cases, per [Issue #2: Define Use Cases](https://github.com/mitchellciupak/nlog/issues/2)
 * 20220518 - Added FRs, per [Issue #3: Define Functional Reqs](https://github.com/mitchellciupak/nlog/issues/3)
 * 20220518 - Translating Use Cases to a Markdown Table for Readability
+* 20220518 - Added NFRs, per [Issue #4: Define Non-Functional Reqs](https://github.com/mitchellciupak/nlog/issues/4)
