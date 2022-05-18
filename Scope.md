@@ -37,9 +37,29 @@
 * Scenario: The Evaluator is requesting a report between two time intervals, filtered by the category/alignment/path
 * Use Case: The user runs the report command (undecided via cli, browser extension, or web app) and is given (undecided method (email, return, etc.) and format (pdf, html, md)) after a short period of time a report of time spent and resources used of the specific category/alignment/path filtered.
 
+# [Functional Requirements](https://github.com/mitchellciupak/nlog/issues/3)
+| Functional Requirement No. | Function | Description |
+|    :----:   |    :----:   |    :----:   |
+| FR 1   | nlog import [ url ] | Import and/or web clip content from URL into Notion Media Page and Notion Training Log Page, populating related metadata and organizing appropriate to convention |
+| FR 2   | nlog import [ url ] --annotate | Import and/or web clip content from URL into Notion Media Page and Notion Training Log Page, populating related metadata and organizing appropriate to convention. Additionally, creating and importing the URL content into a OneNote page |
+| FR 3   | nlog start [ id ] | Start the time tacking of a learning resource entry by id |
+| FR 4   | nlog start [ url ] | Start the time tacking of a learning resource entry by URL |
+| FR 5   | nlog stop [ id | url ] | Stop the time tacking of a learning resource entry by id or URL |
+| FR 6   | nlog report --start [time] --end [time] | Produce report based on time interval |
+| FR 7   | nlog report --start [time] --end [time] --filter [ filter ] | Produce report based on time interval and filter |
+| FR 8   | nlog list --filters | List all avail filters (user specific) |
+| FR 9   | nlog list --ids | List all avail learning resource entries by id |
+| FR 10 | nlog list --ids --filter [filter] | List all avail learning resource entries by id and filter |
+| FR 11 | nlog auth login | Login via oauth to nlog |
+| FR 12 | nlog auth connect --notion | Connect nlog to Notion account |
+| FR 13 | nlog auth connect --onenote | Connect nlog to Microsoft Office Online account |
+| FR 14 | nlog auth status | Produce status report based on connections to nlog, Notion, or MS Office Online |
+
+
 ***
 
 # Page Update Log
 * 20220518 - Created, per [Sprint 0: Discovery ](https://github.com/mitchellciupak/nlog/projects/1)
 * 20220518 - Added Personas, per [Issue #1: Define Personas](https://github.com/mitchellciupak/nlog/issues/1)
 * 20220518 - Added Use Cases, per [Issue #2: Define Use Cases](https://github.com/mitchellciupak/nlog/issues/2)
+* 20220518 - Added FRs, per [Issue #3: Define Functional Reqs](https://github.com/mitchellciupak/nlog/issues/3)
