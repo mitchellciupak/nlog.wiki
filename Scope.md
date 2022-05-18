@@ -4,7 +4,7 @@
 
 # [Use Cases](https://github.com/mitchellciupak/nlog/issues/2)
 | Use Case No. | Persona | Scenario | Use Case |
-|    :----:   |    :----:   |    :----:   |    :----:   |
+|    :----:   |    :----:   |    :----    |    :----    |
 | UC 1 | Self-Learner | The Self-Learner is organizing a new learning resource using nlog, the learning resources requires no annotation. | The user runs the import command (undecided via cli, browser extension, or web app) and sees after a short period of time for the new resource to appear in Notion (Media (including web clip) & Training Log). |
 | UC 2 | Self-Learner | The Self-Learner is organizing a new learning resource using nlog, the learning resources will be annotated. | The user runs the import command (undecided via cli, browser extension, or web app) and sees after a short period of time for the new resource to appear in Notion (Media (including web clip) & Training Log). The user also sees after a short period of time for the new resource to be now populated in their OneNote, ready for annotation. |
 | UC 3 | Self-Learner | The Self-Learner is starting to consume a new learning resource using nlog. | The user runs the start command (undecided via cli, browser extension, or web app) and sees after a short period of time for the time tracking for the learning resource in Notion Training Logs has started. |
@@ -16,16 +16,16 @@
 
 # [Functional Requirements](https://github.com/mitchellciupak/nlog/issues/3)
 | Functional Requirement No. | Function | Description |
-|    :----:   |    :----:   |    :----:   |
-| FR 1   | nlog import [ url ] | Import and/or web clip content from URL into Notion Media Page and Notion Training Log Page, populating related metadata and organizing appropriate to convention |
-| FR 2   | nlog import [ url ] --annotate | Import and/or web clip content from URL into Notion Media Page and Notion Training Log Page, populating related metadata and organizing appropriate to convention. Additionally, creating and importing the URL content into a OneNote page |
-| FR 3   | nlog start [ id ] | Start the time tacking of a learning resource entry by id |
-| FR 4   | nlog start [ url ] | Start the time tacking of a learning resource entry by URL |
-| FR 5   | nlog stop [ id | url ] | Stop the time tacking of a learning resource entry by id or URL |
-| FR 6   | nlog report --start [time] --end [time] | Produce report based on time interval |
-| FR 7   | nlog report --start [time] --end [time] --filter [ filter ] | Produce report based on time interval and filter |
-| FR 8   | nlog list --filters | List all avail filters (user specific) |
-| FR 9   | nlog list --ids | List all avail learning resource entries by id |
+|    :----:   |    :----:   |    :----    |
+| FR 1  | nlog import [ url ] | Import and/or web clip content from URL into Notion Media Page and Notion Training Log Page, populating related metadata and organizing appropriate to convention |
+| FR 2  | nlog import [ url ] --annotate | Import and/or web clip content from URL into Notion Media Page and Notion Training Log Page, populating related metadata and organizing appropriate to convention. Additionally, creating and importing the URL content into a OneNote page |
+| FR 3  | nlog start [ id ] | Start the time tacking of a learning resource entry by id |
+| FR 4  | nlog start [ url ] | Start the time tacking of a learning resource entry by URL |
+| FR 5  | nlog stop [ id \ url ] | Stop the time tacking of a learning resource entry by id or URL |
+| FR 6  | nlog report --start [time] --end [time] | Produce report based on time interval |
+| FR 7  | nlog report --start [time] --end [time] --filter [ filter ] | Produce report based on time interval and filter |
+| FR 8  | nlog list --filters | List all avail filters (user specific) |
+| FR 9  | nlog list --ids | List all avail learning resource entries by id |
 | FR 10 | nlog list --ids --filter [filter] | List all avail learning resource entries by id and filter |
 | FR 11 | nlog auth login | Login via oauth to nlog |
 | FR 12 | nlog auth connect --notion | Connect nlog to Notion account |
@@ -34,15 +34,15 @@
 
 # [Non-Functional Requirements](https://github.com/mitchellciupak/nlog/issues/4)
 | Non-Functional Requirement No. | Category | Description |
-|    :----:   |    :----:   |    :----:   |
-| NFR 1   | Security | The cli will authorize users using oauth and exchanged tokens |
-| NFR 2   | Security | Information will be encrypted in transit using HTTPS |
-| NFR 3   | Capacity | The application as a whole will be built to accommodate <10 users, per Issue #8 |
-| NFR 4   | Compatibility | The cli will have very low system requirements, no strict requirements will be listed |
-| NFR 5   | Compatibility | The cli will be primarily written for Linux based systems, but will be required to run on Windows Subsystem for Linux |
-| NFR 6   | Availability | The backend will be running on Firebase Functions, so the application's availability will be dictated by Google's standards |
-| NFR 6   | Scalability | The backend will be running on Firebase Functions, so the application's scalability will be dictated by Google's standards |
-| NFR 7   | Disaster Recovery |  There will be no DR plan for the backend, in the event of failure all data will be lost |
+|    :----:   |    :----:   |    :----    |
+| NFR 1  | Security | The cli will authorize users using oauth and exchanged tokens |
+| NFR 2  | Security | Information will be encrypted in transit using HTTPS |
+| NFR 3  | Capacity | The application as a whole will be built to accommodate <10 users, per Issue #8 |
+| NFR 4  | Compatibility | The cli will have very low system requirements, no strict requirements will be listed |
+| NFR 5  | Compatibility | The cli will be primarily written for Linux based systems, but will be required to run on Windows Subsystem for Linux |
+| NFR 6  | Availability | The backend will be running on Firebase Functions, so the application's availability will be dictated by Google's standards |
+| NFR 6  | Scalability | The backend will be running on Firebase Functions, so the application's scalability will be dictated by Google's standards |
+| NFR 7  | Disaster Recovery | There will be no DR plan for the backend, in the event of failure all data will be lost |
 
 ***
 
@@ -53,3 +53,4 @@
 * 20220518 - Added FRs, per [Issue #3: Define Functional Reqs](https://github.com/mitchellciupak/nlog/issues/3)
 * 20220518 - Translating Use Cases to a Markdown Table for Readability
 * 20220518 - Added NFRs, per [Issue #4: Define Non-Functional Reqs](https://github.com/mitchellciupak/nlog/issues/4)
+* 20220518 - Updating all Markdown Tables to Left Align all Descriptions and examples of expected multi-line text
