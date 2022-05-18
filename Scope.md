@@ -3,39 +3,16 @@
 * Evaluator - Someone (can be the Self-Learner) who is looking to assess the time, effort, and value that the Self-Learner has put into learning categorially to assess the best path moving forward for the Self-Learner.
 
 # [Use Cases](https://github.com/mitchellciupak/nlog/issues/2)
-## Use Case 1
-* Persona: Self-Learner
-* Scenario: The Self-Learner is organizing a new learning resource using nlog, the learning resources requires no annotation.
-* Use Case: The user runs the import command (undecided via cli, browser extension, or web app) and sees after a short period of time for the new resource to appear in Notion (Media (including web clip) & Training Log).
-## Use Case 2
-*Persona: Self-Learner
-* Scenario: The Self-Learner is organizing a new learning resource using nlog, the learning resources will be annotated.
-* Use Case: The user runs the import command (undecided via cli, browser extension, or web app) and sees after a short period of time for the new resource to appear in Notion (Media (including web clip) & Training Log). The user also sees after a short period of time for the new resource to be now populated in their OneNote, ready for annotation.
-## Use Case 3
-* Persona: Self-Learner
-* Scenario: The Self-Learner is starting to consume a new learning resource using nlog.
-* Use Case: The user runs the start command (undecided via cli, browser extension, or web app) and sees after a short period of time for the time tracking for the learning resource in Notion Training Logs has started.
-## Use Case 4
-* Persona: Self-Learner
-* Scenario: The Self-Learner is organizing and starting to consume a new learning resource using nlog, the learning resources requires no annotation.
-* Use Case: Use Case 1 + Use Case 3
-## Use Case 5
-* Persona: Self-Learner
-* Scenario: The Self-Learner is organizing and starting to consume a new learning resource using nlog, the learning resources will be annotated.
-* Use Case: Use Case 2 + Use Case 3
-## Use Case 6
-(undecided: may be automatically performed after a week of open training)
-* Persona: Self-Learner
-* Scenario: The Self-Learner is done consuming a new learning resource using nlog
-* Use Case: The user runs the stop command (undecided via cli, browser extension, or web app) and sees after a short period of time for the time tracking for the learning resource in Notion Training Logs has stopped.
-## Use Case 7
-* Persona: Evaluator
-* Scenario: The Evaluator is requesting a report between two time intervals
-* Use Case: The user runs the report command (undecided via cli, browser extension, or web app) and is given (undecided method (email, return, etc.) and format (pdf, html, md)) after a short period of time a report of time spent and resources used of all categories by category/alignment/path.
-## Use Case 8
-* Persona: Evaluator
-* Scenario: The Evaluator is requesting a report between two time intervals, filtered by the category/alignment/path
-* Use Case: The user runs the report command (undecided via cli, browser extension, or web app) and is given (undecided method (email, return, etc.) and format (pdf, html, md)) after a short period of time a report of time spent and resources used of the specific category/alignment/path filtered.
+| Use Case No. | Persona | Scenario | Use Case |
+|    :----:   |    :----:   |    :----:   |    :----:   |
+| UC 1 | Self-Learner | The Self-Learner is organizing a new learning resource using nlog, the learning resources requires no annotation. | The user runs the import command (undecided via cli, browser extension, or web app) and sees after a short period of time for the new resource to appear in Notion (Media (including web clip) & Training Log). |
+| UC 2 | Self-Learner | The Self-Learner is organizing a new learning resource using nlog, the learning resources will be annotated. | The user runs the import command (undecided via cli, browser extension, or web app) and sees after a short period of time for the new resource to appear in Notion (Media (including web clip) & Training Log). The user also sees after a short period of time for the new resource to be now populated in their OneNote, ready for annotation. |
+| UC 3 | Self-Learner | The Self-Learner is starting to consume a new learning resource using nlog. | The user runs the start command (undecided via cli, browser extension, or web app) and sees after a short period of time for the time tracking for the learning resource in Notion Training Logs has started. |
+| UC 4 | Self-Learner | The Self-Learner is organizing and starting to consume a new learning resource using nlog, the learning resources requires no annotation. | Use Case 1 + Use Case 3 |
+| UC 5 | Self-Learner | The Self-Learner is organizing and starting to consume a new learning resource using nlog, the learning resources will be annotated. | Use Case 2 + Use Case 3 |
+| UC 6 | Self-Learner | The Self-Learner is done consuming a new learning resource using nlog (undecided: may be automatically performed after a week of open training) | The user runs the stop command (undecided via cli, browser extension, or web app) and sees after a short period of time for the time tracking for the learning resource in Notion Training Logs has stopped. |
+| UC 7 | Evaluator | The Evaluator is requesting a report between two time intervals. | The user runs the report command (undecided via cli, browser extension, or web app) and is given (undecided method (email, return, etc.) and format (pdf, html, md)) after a short period of time a report of time spent and resources used of all categories by category/alignment/path. |
+| UC 8 | Evaluator | The Evaluator is requesting a report between two time intervals, filtered by the category/alignment/path. | The user runs the report command (undecided via cli, browser extension, or web app) and is given (undecided method (email, return, etc.) and format (pdf, html, md)) after a short period of time a report of time spent and resources used of the specific category/alignment/path filtered. |
 
 # [Functional Requirements](https://github.com/mitchellciupak/nlog/issues/3)
 | Functional Requirement No. | Function | Description |
@@ -63,3 +40,4 @@
 * 20220518 - Added Personas, per [Issue #1: Define Personas](https://github.com/mitchellciupak/nlog/issues/1)
 * 20220518 - Added Use Cases, per [Issue #2: Define Use Cases](https://github.com/mitchellciupak/nlog/issues/2)
 * 20220518 - Added FRs, per [Issue #3: Define Functional Reqs](https://github.com/mitchellciupak/nlog/issues/3)
+* 20220518 - Translating Use Cases to a Markdown Table for Readability
